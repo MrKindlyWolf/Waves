@@ -28,7 +28,7 @@ documentation = "https://getwaves.dev"
 packages = [{ include = "waves" }]
 
 [tool.poetry.dependencies]
-requests = "~2.32.5"
+requests = "~2.33.0"
 mutagen = "^1.47.0"
 dataclasses-json = "^0.6.7"
 pathvalidate = "^3.3.1"
@@ -48,7 +48,7 @@ tidalapi = "^0.8.10"
 python-ffmpeg = "^2.0.12"
 pycryptodome = "^3.23.0"
 certifi = ">=2026.4.22"
-urllib3 = "^2.7.0"
+urllib3 = "^2.8.0"
 
 [project.optional-dependencies]
 gui = ["pyside6"]
@@ -62,8 +62,8 @@ deptry = "^0.24.0"
 pre-commit = "^4.5.0"
 tox = "^4.32.0"
 pyupgrade = "^3.21.2"
-pillow = "^12.0.0"
-black = "^25.11.0"
+pillow = "^13.0.0"
+black = "^26.10.1"
 nuitka = "4.2.2"
 
 [build-system]
